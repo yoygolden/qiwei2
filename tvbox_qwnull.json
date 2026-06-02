@@ -1,0 +1,56 @@
+{
+  "sites": [
+    {
+      "key": 1,
+      "name": "七味-电影",
+      "api": "https://www.qwnull.com/vt/1.html",
+      "type": 0,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": 2,
+      "name": "七味-剧集",
+      "api": "https://www.qwnull.com/vt/2.html",
+      "type": 0,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": 3,
+      "name": "七味-综艺",
+      "api": "https://www.qwnull.com/vt/3.html",
+      "type": 0,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": 4,
+      "name": "七味-动漫",
+      "api": "https://www.qwnull.com/vt/4.html",
+      "type": 0,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": 5,
+      "name": "七味-短剧",
+      "api": "https://www.qwnull.com/vt/30.html",
+      "type": 0,
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "parses": [
+    {
+      "name": "七味内置解析",
+      "type": 0,
+      "url": "https://www.qwnull.com/py/"
+    }
+  ]
+}
